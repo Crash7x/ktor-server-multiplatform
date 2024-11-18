@@ -1,14 +1,20 @@
 package com.example.plugins
 
 import io.ktor.server.application.*
-import io.ktor.server.response.*
+import io.ktor.server.auth.*
 import io.ktor.server.routing.*
+import com.example.features.auth.resource.loginEndpoint
+import com.example.features.auth.resource.signupEndpoint
 
 fun Application.configureRouting() {
 
-    routing {
-        get("/") {
-            call.respondText("Hello World!")
+    install(Routing) {
+
+        signupEndpoint()
+        loginEndpoint()
+
+        authenticate("auth-jwt") {
+
         }
     }
 }
