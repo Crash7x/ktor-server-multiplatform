@@ -5,6 +5,7 @@ import io.ktor.server.auth.*
 import io.ktor.server.routing.*
 import com.example.features.auth.resource.loginEndpoint
 import com.example.features.auth.resource.signupEndpoint
+import com.example.features.character.resource.characterEndpoint
 
 fun Application.configureRouting() {
 
@@ -12,7 +13,7 @@ fun Application.configureRouting() {
 
         signupEndpoint()
         loginEndpoint()
-
+characterEndpoint()
         authenticate("auth-jwt") {
 
         }
