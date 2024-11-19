@@ -12,8 +12,9 @@ const val PASSWORD_DATABASE = "761ihigoz"
 
 const val ENDPOINT_SIGNUP = "/auth/signup"
 const val ENDPOINT_LOGIN = "auth/login"
-const val ENDPOINT_FRIEND_LIST = "/character"
-const val ENDPOINT_CHAT_HISTORY = "/character/{id}"
+const val ENDPOINT_CHARACTER = "/character/{id}"
+
+const val BASE_URL_RICK_AND_MORTY = "https://rickandmortyapi.com/api/"
 
 val ERROR_USER_EXISTS: HashMap<String, String> = hashMapOf("message" to "User already exists.")
 val ERROR_USER_NOT_EXISTS: HashMap<String, String> = hashMapOf("message" to "User doesn't exists.")
