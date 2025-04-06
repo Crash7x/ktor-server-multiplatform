@@ -9,7 +9,7 @@ val ktorfit_version: String by project
 
 plugins {
     kotlin("jvm") version "1.8.21"
-    id("io.ktor.plugin") version "2.3.1"
+    id("io.ktor.plugin") version "3.1.1"
     id("org.jetbrains.kotlin.plugin.serialization") version "1.8.21"
     id("com.google.devtools.ksp") version "2.0.21-1.0.28"
     id("de.jensklingenberg.ktorfit") version "2.2.0"
@@ -43,7 +43,6 @@ dependencies {
     implementation("io.ktor:ktor-client-content-negotiation:$ktor_version")
     implementation("io.ktor:ktor-serialization-kotlinx-json:$ktor_version")
     implementation("io.ktor:ktor-server-websockets:$ktor_version")
-    implementation("io.ktor:ktor-server-netty:$ktor_version")
     implementation("ch.qos.logback:logback-classic:$logback_version")
 
     // exposed
@@ -60,7 +59,4 @@ dependencies {
 
     // Gson
     implementation("com.google.code.gson:gson:$gson_version")
-
-    testImplementation("io.ktor:ktor-server-tests:$ktor_version")
-    testImplementation("org.jetbrains.kotlin:kotlin-test-junit:$kotlin_version")
 }

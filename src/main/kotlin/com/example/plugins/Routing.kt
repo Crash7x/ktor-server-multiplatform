@@ -9,7 +9,7 @@ import com.example.features.character.resource.characterEndpoint
 
 fun Application.configureRouting() {
 
-    install(Routing) {
+    routing {
 
         signupEndpoint()
         loginEndpoint()
